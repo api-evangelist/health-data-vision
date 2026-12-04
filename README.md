@@ -1,4 +1,4 @@
-# Health Data Vision
+# Reveleer
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Reveleer (Health Data Vision) provides an AI‑enabled software platform that helps health plans and providers manage value‑based care. Their solutions cover member management, risk adjustment, quality improvement, care‑gap management, HEDIS audit, and clinical data repository services, enabling large payer organizations to automate chart retrieval, improve RAF accuracy, and streamline operations at scale.
+Reveleer provides an AI‑enabled software platform that helps payers and providers manage value‑based care programs. Their solutions include member management, risk adjustment, quality improvement, HEDIS audit, and clinical data integration, aiming to improve outcomes, streamline workflows, and increase reimbursement accuracy across the healthcare ecosystem.
 
-**Areas:** Company · Healthcare · AI · Data · Analytics · Platform
+**Areas:** Healthcare · AI · Value-Based Care · Data Integration · Platform
 
-## Health Data Vision on APIs.io
+## Reveleer on APIs.io
 
-Everything profiled for Health Data Vision is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/health-data-vision/](https://apis.io/providers/health-data-vision/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Reveleer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/health-data-vision/](https://apis.io/providers/health-data-vision/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Reveleer API](https://apis.io/apis/health-data-vision/reveleer-api/) — API documented at Reveleer developer resources but no machine‑readable contract found.
 
 ### Published properties
 
@@ -80,7 +84,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Health Data Vision Domain Security](https://apis.io/security/health-data-vision/health-data-vision-domain-security/)
+- [Reveleer Domain Security](https://apis.io/security/health-data-vision/health-data-vision-domain-security/)
 
 ## Where to find this API
 
@@ -94,25 +98,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.5** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 15.4** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 16.4 |
 | Operational transparency | 9.5 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -144,7 +148,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Health Data Vision: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Reveleer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
